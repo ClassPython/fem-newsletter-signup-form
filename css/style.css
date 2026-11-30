@@ -78,6 +78,8 @@
 html, body {
   margin: 0;
   padding: 0;
+  min-height: 100vh; /* or height: 100% */
+  margin: 0;
 }
 
 body{
@@ -264,10 +266,6 @@ body{
 
 .field-group.has-error .error-message{
   display: block;
-}
-
-.form-input{
-  background-color: var(--white);
 }
 
 .form-input:focus{
@@ -499,7 +497,9 @@ input:focus {
 
   .main-container{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    /* grid-template-columns: 1fr 1fr; */
+    /* grid-template-columns: minmax(0, 376px) minmax(0, 400px); */
+    grid-template-columns: minmax(376px, 0.94fr) minmax(400px, 1fr);
     grid-template-rows: 1fr;
     column-gap: var(--spacing-400);
     max-width: 904px;
@@ -512,9 +512,10 @@ input:focus {
   }
 
   .hero-image{
-    min-width: 400px;
+    /* min-width: 400px; */
     height: auto;
     aspect-ratio: 400/593;
+    width: 100%;
   }
 
   .form-container{
