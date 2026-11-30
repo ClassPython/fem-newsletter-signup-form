@@ -51,7 +51,6 @@ form.addEventListener('submit', (e) => {
 
     // Show success overlay
     successView.hidden = false;
-    // successView.classList.add('active');
     successView.showModal();
 
     // Move focus to the heading (or use successButton.focus())
@@ -62,7 +61,6 @@ form.addEventListener('submit', (e) => {
 // 2. Handle Dismissing Overlay (Hide Overlay & Return Focus)
 successButton.addEventListener('click', () => {
   // Hide success overlay
-  // successView.classList.remove('active');
   successView.close()
   successView.hidden = true;
 
