@@ -330,6 +330,31 @@ input:focus {
 /* Success screen */
 /* --see main container for position relative settings --*/
 
+/* ----- */
+/* Ensures style sheet handles the visual states the JavaScript is toggling: */
+
+/* 1. Style invalid inputs tied to JS validation */
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: var(--red);
+  outline-color: var(--red);
+}
+
+/* 2. Style the native dialog and its backdrop */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog:focus-visible,
+dialog button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+
+
+/* ------ */
+
 /* Hidden state for the success screen */
 .success-screen {
   display: none; 
