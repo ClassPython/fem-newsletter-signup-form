@@ -15,6 +15,7 @@ const main = document.querySelector('.main-container');
 inputs.forEach((input) => {
   input.addEventListener('input', () => {
     fieldGroup.classList.remove('has-error');
+    emailInput.removeAttribute('aria-invalid');
     errorContainer.textContent = '';
     errorContainer.hidden = true;
   });

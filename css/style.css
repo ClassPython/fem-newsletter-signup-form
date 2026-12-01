@@ -437,9 +437,9 @@ dialog button:focus-visible {
   background-image: var(--gradient);
 }
 
-#success-heading:focus{
+/* #success-heading:focus{
   outline: none;
-}
+} */
 
 
 @media screen and (min-width:48em){
